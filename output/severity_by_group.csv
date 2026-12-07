@@ -1,0 +1,61 @@
+level,anemia_child,n,pct,group_n,panel
+Middle,Mild,596,26.50066696309471,2249,Household wealth
+Middle,Moderate,865,38.46153846153846,2249,Household wealth
+Middle,Not anemic,729,32.41440640284571,2249,Household wealth
+Middle,Severe,59,2.6233881725211203,2249,Household wealth
+Poorer,Mild,525,25.785854616895875,2036,Household wealth
+Poorer,Moderate,926,45.481335952848724,2036,Household wealth
+Poorer,Not anemic,498,24.459724950884087,2036,Household wealth
+Poorer,Severe,87,4.273084479371317,2036,Household wealth
+Poorest,Mild,522,25.56317335945152,2042,Household wealth
+Poorest,Moderate,983,48.13907933398629,2042,Household wealth
+Poorest,Not anemic,418,20.470127326150834,2042,Household wealth
+Poorest,Severe,119,5.827619980411361,2042,Household wealth
+Richer,Mild,606,28.304530593180758,2141,Household wealth
+Richer,Moderate,750,35.03035964502569,2141,Household wealth
+Richer,Not anemic,737,34.42316674451191,2141,Household wealth
+Richer,Severe,48,2.241943017281644,2141,Household wealth
+Richest,Mild,505,29.463243873978996,1714,Household wealth
+Richest,Moderate,403,23.512252042007002,1714,Household wealth
+Richest,Not anemic,797,46.49941656942824,1714,Household wealth
+Richest,Severe,9,0.5250875145857643,1714,Household wealth
+Higher,Mild,261,28.712871287128714,909,Mother's education
+Higher,Moderate,182,20.022002200220022,909,Mother's education
+Higher,Not anemic,464,51.04510451045105,909,Mother's education
+Higher,Severe,2,0.22002200220022003,909,Mother's education
+No education,Mild,994,25.51334702258727,3896,Mother's education
+No education,Moderate,1777,45.610882956878854,3896,Mother's education
+No education,Not anemic,941,24.152977412731005,3896,Mother's education
+No education,Severe,184,4.722792607802875,3896,Mother's education
+Primary,Mild,476,27.466820542412002,1733,Mother's education
+Primary,Moderate,701,40.45008655510675,1733,Mother's education
+Primary,Not anemic,502,28.967109059434506,1733,Mother's education
+Primary,Severe,54,3.11598384304674,1733,Mother's education
+Secondary,Mild,1023,28.073545554335894,3644,Mother's education
+Secondary,Moderate,1267,34.76948408342481,3644,Mother's education
+Secondary,Not anemic,1272,34.90669593852909,3644,Mother's education
+Secondary,Severe,82,2.2502744237102084,3644,Mother's education
+Mild,Mild,772,28.299120234604107,2728,Mother's anemia
+Mild,Moderate,1075,39.40615835777126,2728,Mother's anemia
+Mild,Not anemic,797,29.215542521994134,2728,Mother's anemia
+Mild,Severe,84,3.0791788856304985,2728,Mother's anemia
+Moderate,Mild,837,27.69688947716744,3022,Mother's anemia
+Moderate,Moderate,1391,46.029119788219724,3022,Mother's anemia
+Moderate,Not anemic,664,21.972203838517537,3022,Mother's anemia
+Moderate,Severe,130,4.301786896095301,3022,Mother's anemia
+Not anemic,Mild,1088,26.13499879894307,4163,Mother's anemia
+Not anemic,Moderate,1329,31.924093202017776,4163,Mother's anemia
+Not anemic,Not anemic,1659,39.85106894066779,4163,Mother's anemia
+Not anemic,Severe,87,2.089839058371367,4163,Mother's anemia
+Severe,Mild,30,20.13422818791946,149,Mother's anemia
+Severe,Moderate,82,55.033557046979865,149,Mother's anemia
+Severe,Not anemic,23,15.436241610738255,149,Mother's anemia
+Severe,Severe,14,9.395973154362416,149,Mother's anemia
+Rural,Mild,1661,26.708474031194726,6219,Residence
+Rural,Moderate,2607,41.91992281717318,6219,Residence
+Rural,Not anemic,1685,27.094388165299886,6219,Residence
+Rural,Severe,266,4.277214986332208,6219,Residence
+Urban,Mild,1093,27.580116073681555,3963,Residence
+Urban,Moderate,1320,33.308099924299775,3963,Residence
+Urban,Not anemic,1494,37.698713096139286,3963,Residence
+Urban,Severe,56,1.4130709058793842,3963,Residence

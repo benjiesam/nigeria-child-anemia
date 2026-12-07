@@ -1,0 +1,64 @@
+model,term,est,scale,lo,hi
+Main PO model,anemia_motherMild,1.4478077315923785,OR,NA,NA
+Main PO model,anemia_motherModerate,1.9650683015126165,OR,NA,NA
+Main PO model,anemia_motherSevere,3.758859205262815,OR,NA,NA
+Main PO model,wealthPoorer,0.891574209721707,OR,NA,NA
+Main PO model,wealthMiddle,0.6809042650827933,OR,NA,NA
+Main PO model,wealthRicher,0.6545683410456824,OR,NA,NA
+Main PO model,wealthRichest,0.4808275922228726,OR,NA,NA
+Main PO model,educPrimary,0.9270075980262532,OR,NA,NA
+Main PO model,educSecondary,0.8228400226538635,OR,NA,NA
+Main PO model,educHigher,0.5261982526219843,OR,NA,NA
+Main PO model,residenceRural,1.0525316221933827,OR,NA,NA
+Main PO model,mother_age15-24,1.2133489430506685,OR,NA,NA
+Main PO model,mother_age35-49,0.9169628868424413,OR,NA,NA
+Main PO model,births52,1.4919819543502153,OR,NA,NA
+Main PO model,births53+,1.71783577682856,OR,NA,NA
+Main PO model,feverYes,1.523800402648298,OR,NA,NA
+Main PO model,bednetYes,1.0658666210914753,OR,NA,NA
+Main PO model,breastfeedSame day (after 1 hour),0.8946958529266169,OR,NA,NA
+Main PO model,breastfeed1+ days,1.004078231640441,OR,NA,NA
+Main PO model,breastfeedNot recorded,0.5364923168991043,OR,NA,NA
+Main PO model,ironYes,1.0509772179748949,OR,NA,NA
+PO without iron term,anemia_motherMild,1.4484638055337546,OR,NA,NA
+PO without iron term,anemia_motherModerate,1.9637215676801154,OR,NA,NA
+PO without iron term,anemia_motherSevere,3.7510535231929283,OR,NA,NA
+PO without iron term,wealthPoorer,0.8913902917050126,OR,NA,NA
+PO without iron term,wealthMiddle,0.6820446584915758,OR,NA,NA
+PO without iron term,wealthRicher,0.6568721465786794,OR,NA,NA
+PO without iron term,wealthRichest,0.48216461054327375,OR,NA,NA
+PO without iron term,educPrimary,0.9293553297730283,OR,NA,NA
+PO without iron term,educSecondary,0.8276303133296908,OR,NA,NA
+PO without iron term,educHigher,0.5307096096563328,OR,NA,NA
+PO without iron term,residenceRural,1.051788552877925,OR,NA,NA
+PO without iron term,mother_age15-24,1.2124570977197062,OR,NA,NA
+PO without iron term,mother_age35-49,0.9179236545395624,OR,NA,NA
+PO without iron term,births52,1.4912655854920809,OR,NA,NA
+PO without iron term,births53+,1.7174544971930206,OR,NA,NA
+PO without iron term,feverYes,1.521711192197774,OR,NA,NA
+PO without iron term,bednetYes,1.0645975231101508,OR,NA,NA
+PO without iron term,breastfeedSame day (after 1 hour),0.8945919044469279,OR,NA,NA
+PO without iron term,breastfeed1+ days,1.002764479602787,OR,NA,NA
+PO without iron term,breastfeedNot recorded,0.5358626297902297,OR,NA,NA
+PO with mother Hb (per +1 g/dl),hb_mother_gdl,0.8125675773857988,OR,NA,NA
+Linear model for child Hb (g/dl),anemia_motherMild,-0.29880801069245305,g/dl difference,-0.3741345419939676,-0.2234814793909385
+Linear model for child Hb (g/dl),anemia_motherModerate,-0.5564111127583027,g/dl difference,-0.6303945651712866,-0.4824276603453188
+Linear model for child Hb (g/dl),anemia_motherSevere,-1.0996734457424289,g/dl difference,-1.366240317185551,-0.8331065742993067
+Linear model for child Hb (g/dl),wealthPoorer,0.14898523521096804,g/dl difference,0.0417178013453674,0.2562526690765687
+Linear model for child Hb (g/dl),wealthMiddle,0.3857574192438074,g/dl difference,0.2753228682122364,0.4961919702753784
+Linear model for child Hb (g/dl),wealthRicher,0.3753161493490342,g/dl difference,0.2562979143491351,0.49433438434893323
+Linear model for child Hb (g/dl),wealthRichest,0.652036253382648,g/dl difference,0.5204638733536292,0.7836086334116669
+Linear model for child Hb (g/dl),educPrimary,0.09361236883401561,g/dl difference,-0.005687500029769449,0.19291223769780066
+Linear model for child Hb (g/dl),educSecondary,0.1654075379256033,g/dl difference,0.07692204598837317,0.25389302986283346
+Linear model for child Hb (g/dl),educHigher,0.5151900043848663,g/dl difference,0.3958297230160953,0.6345502857536373
+Linear model for child Hb (g/dl),residenceRural,-0.05908500732258088,g/dl difference,-0.13063081613823255,0.01246080149307078
+Linear model for child Hb (g/dl),mother_age15-24,-0.16040389081967107,g/dl difference,-0.24494391967896295,-0.07586386196037918
+Linear model for child Hb (g/dl),mother_age35-49,0.0566989073608513,g/dl difference,-0.015767036679298282,0.12916485140100087
+Linear model for child Hb (g/dl),births52,-0.2825052286949944,g/dl difference,-0.35588609337077387,-0.20912436401921491
+Linear model for child Hb (g/dl),births53+,-0.40948671659124275,g/dl difference,-0.5289174866932553,-0.29005594648923017
+Linear model for child Hb (g/dl),feverYes,-0.37913753048250143,g/dl difference,-0.44912708355475417,-0.3091479774102487
+Linear model for child Hb (g/dl),bednetYes,-0.028519611888802716,g/dl difference,-0.0948405338017885,0.03780131002418308
+Linear model for child Hb (g/dl),breastfeedSame day (after 1 hour),0.08712793483785405,g/dl difference,-6.746543203006716e-5,0.17432333510773818
+Linear model for child Hb (g/dl),breastfeed1+ days,-0.023499824372668513,g/dl difference,-0.13111769469572665,0.08411804595038962
+Linear model for child Hb (g/dl),breastfeedNot recorded,0.47848774695371993,g/dl difference,0.4069392809984796,0.5500362129089602
+Linear model for child Hb (g/dl),ironYes,-0.020784641749867733,g/dl difference,-0.09486939263403515,0.053300109134299695

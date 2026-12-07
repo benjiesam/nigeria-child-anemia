@@ -1,0 +1,3 @@
+estimate,any_anemia_pct,severe_pct
+Unweighted (tested children),68.77823610292674,3.1624435277941467
+IPW: reweighted to all children in file,70.3061377990228,3.483071110220574
