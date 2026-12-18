@@ -71,3 +71,7 @@ figures/         PNG figures
 Adeola Adesina, *Factors Affecting Children Anemia Level*, Kaggle, 2023 (Open Database Licence). Underlying data: National Population Commission (NPC) [Nigeria] and ICF, *Nigeria Demographic and Health Survey 2018*. Use of DHS microdata for research normally requires registration with The DHS Program.
 
 Author: Benjamin Sam
+
+## AI use
+
+I used AI coding tools (Claude, by Anthropic) to write much of the R code and this README, and I checked each result against the data myself.
